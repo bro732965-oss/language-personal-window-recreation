@@ -1,7 +1,7 @@
 # PWR - Personal Window Recreation
 
 **The simplest programming language for creativity!**
-
+[русская версия документа как пользоваться] (readRU.md)
 [📄 PWR Code](office.py)
 [📜 License](License.txt)
 
