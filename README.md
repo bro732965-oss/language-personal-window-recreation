@@ -1,6 +1,7 @@
 # PWR - Personal Window Recreation
 
 **The simplest programming language for creativity!**
+[donated](https://boosty.to/ariona.sponsored/ref)
 [русская версия документа как пользоваться](readRU.md)
 [PWR Code](office.py)
 [License](License.txt)
