@@ -8,7 +8,7 @@ import subprocess
 from tkinter import messagebox
 import ast
 import time
-import re  # <--- ДОБАВЛЕНО
+import re  
 
 # ========== ЦВЕТА ДЛЯ КОНСОЛИ ==========
 class Colors:
