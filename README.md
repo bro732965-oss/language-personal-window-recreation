@@ -2,8 +2,8 @@
 
 **The simplest programming language for creativity!**
 [русская версия документа как пользоваться](readRU.md)
-[📄 PWR Code](office.py)
-[📜 License](License.txt)
+[PWR Code](office.py)
+[License](License.txt)
 
 ![Table in PWR](Screenshot_2026-06-30-17-18-51-745_iiec.pyramide.python-edit.jpg)
 ![Mona Lisa in PWR](Screenshot_2026-06-30-10-48-30-341_iiec.pyramide.python-edit.jpg)
